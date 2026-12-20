@@ -2,8 +2,8 @@
 # AndroRAT 
 
 [![MIT License](https://img.shields.io/badge/license-MIT-blue.svg)](https://opensource.org/licenses/MIT) 
-[![Twitter Follow](https://img.shields.io/twitter/follow/karma9874?label=Follow&style=social)](https://twitter.com/karma9874)
-[![GitHub followers](https://img.shields.io/github/followers/karma9874?label=Follow&style=social)](https://github.com/karma9874)
+[![Twitter Follow](https://img.shields.io/twitter/follow/nomankarim8?label=Follow&style=social)](https://twitter.com/nomankarim8)
+[![GitHub followers](https://img.shields.io/github/followers/nomankarim8?label=Follow&style=social)](https://github.com/nomankarim8)
 
 AndroRAT is a tool designed to give the control of the android system remotely and retrieve informations from it. Androrat is a client/server application developed in Java Android for the client side and the Server is in Python.
 
@@ -30,7 +30,7 @@ AndroRAT requires Python3 and JAVA (or Android Studio)
 
 ## Installation
 ```
-git clone https://github.com/karma9874/AndroRAT.git
+git clone https://github.com/nomankarim8/AndroRAT.git
 cd AndroRAT
 pip install -r requirements.txt
 ```
